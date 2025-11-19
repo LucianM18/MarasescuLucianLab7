@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MarasescuLucianLab7.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Button
+                x:Name="CounterBtn"
+                Text="Click me"
+                Clicked="OnCounterClicked"
+                BackgroundColor="#007AFF"
+                TextColor="White"
+                CornerRadius="12"
+                HeightRequest="45"/>
+
+            <Frame BackgroundColor="#f2f2f2"
+                   CornerRadius="20"
+                   Padding="15"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="15">
+
+                    <!-- IMAGINE PATRAT ROTUNJIT -->
+                    <Frame HeightRequest="200"
+                           WidthRequest="200"
+                           CornerRadius="20"
+                           HasShadow="False"
+                           Padding="0"
+                           HorizontalOptions="Center">
+                        <Image Source="lucian.png"
+                               Aspect="AspectFill"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Center"/>
+                    </Frame>
+
+                    <Label Text="Salutari!"
+                           FontSize="22"
+                           HorizontalOptions="Center"
+                           FontAttributes="Bold"/>
+
+                    <Label Text="Eu sunt Lucian și aceasta este aplicația mea MAUI."
+                           FontSize="16"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center"/>
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
