@@ -1,11 +1,31 @@
-﻿namespace MarasescuLucianLab7
+﻿using MarasescuLucianLab7.Data;
+using System;
+using System.IO;
+
+namespace MarasescuLucianLab7
 {
     public partial class App : Application
     {
+        static ShoppingListDatabase database;
+
+        public static ShoppingListDatabase Database
+        {
+            get
+            {
+                if (database == null)
+                {
+                    database = new ShoppingListDatabase(
+                        Path.Combine(
+                            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+                            "ShoppingList.db3"));
+                }
+                return database;
+            }
+        }
+
         public App()
         {
             InitializeComponent();
-
             MainPage = new AppShell();
         }
     }
